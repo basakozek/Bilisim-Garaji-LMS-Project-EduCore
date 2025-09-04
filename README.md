@@ -3,15 +3,6 @@ Proje Adı: EduCore
 
 Projeyi geliştiren: Başak Özek
 
-Projeyi Bitirme Tarihi: 08.08.2025 20.00
-Teslim Tarihi: 09.08.2025 00.30
-
-Projeyi geliştirirken şehir dışında olduğumdan ve kişisel bilgisayarım yanımda olmadığından geçici olarak babamın iş bilgisayarını kullanmak durumunda kaldım. Ancak cihazın kurumsal güvenlik duvarları nedeniyle projeyi harici bir platforma (GitHub, WhatsApp, Google Drive vb.) aktarmam mümkün olmadı. Bu nedenle, proje dosyalarını manuel olarak farklı bir bilgisayara aktarıp yeniden yapılandırmam gerekti.
-
-Bu durum, kısıtlı zaman ve imkânlarım nedeniyle projenin GitHub’a yüklenme sürecinde gecikmeye sebep olmuştur. Anlayışınız için teşekkür ederim.
-
-
-
 EduCore, eğitim kurumları için kullanıcı (öğrenci, öğretmen, yönetici) ve içerik yönetimini sağlayan bir backend servisidir. Bu proje Spring Boot, JPA, Hibernate, PostgreSQL, Spring Security ve JWT teknolojileri ile geliştirilmiştir.
 
 🚀 Kurulum
